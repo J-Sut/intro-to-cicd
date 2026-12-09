@@ -5,3 +5,4 @@ function sayHi(name) {
 module.exports = sayHi
 
 //Here's my latest comment
+//Second comment to trigger CI
